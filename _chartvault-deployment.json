@@ -1,26 +1,26 @@
 {
   "sourceSha": "8d7fc640f40ff5a69e288dd3dc808b87325627bf",
-  "contentSha256": "d1e387c987a6b21622aab046345191d9fb9115f8198c82308678804fe3695b9a",
+  "contentSha256": "358fe40af1da29b2f17c41531abb6d3131d63094acd696fa10e2af1d6c8b5ac9",
   "datasets": {
-    "sp500": "2026-12-02",
-    "gold": "2026-12-02",
-    "sp500-sector-relative-strength": "2026-12-02"
+    "sp500": "2026-12-03",
+    "gold": "2026-12-03",
+    "sp500-sector-relative-strength": "2026-12-03"
   },
   "publicChecks": {
-    "/": "8a623032c2af2a97f16a19a4f66f711b8d4760016318b6abe975ee30e6620daf",
-    "/sitemap.xml": "846ed4a2b08b0fdd9d00bab4a2feed17ca83bedf32d88c292748e954649ac4e0",
-    "/chart-data/sp500.json": "bb379b01658f9483ece7e598205c97f446f053bc1df365252348660b296fb06d",
-    "/chart-data/gold.json": "1e4a01741e8b02d793b1c0f8ceece2cd2bf9ed2643cbf38e04a6455d2c453315",
-    "/chart-data/sp500-sector-relative-strength.json": "8bfad524ede2de0154fe6157e9070d998c4b756779063ed2b63ce674598eea80",
-    "/nasdaq100-percent-above-moving-averages/": "48fb6cc162d97804d610d712c93dded4f4b31c607fcb78b548a78653ab07d2cb",
-    "/nasdaq100-equal-weight-vs-cap-weight/": "387c1d716cf042e751c814d5288242d0d8ba1e3c0851876dd328d8f72781a7ea",
-    "/nasdaq100-underwater/": "81ef912bdcac9e7f07dd183b7e5fc139b1c53093d23a709969f94119aa64ba00",
-    "/nasdaq100-distance-from-200dma/": "d9bfeec3d94430612af74032f08209213bb6228a67a3d630b78293e132143918",
-    "/nasdaq100-within-5-percent-of-52-week-high/": "50d757519afbd9d4851197de7330f054e413ad80014f47da5e2a3f3e3a0fed05",
-    "/chart-data/nasdaq100-percent-above-moving-averages.json": "ff180480ff22252b757d5c5bfb41008b575437290d46cc63d9ac98f34d7a7dc8",
-    "/chart-data/nasdaq100-equal-weight-vs-cap-weight.json": "98377cf456de779ec1952615564b8fe57b5787d27bb9e11e769ccb0695abc21f",
-    "/chart-data/nasdaq100-underwater.json": "175305c63a45687c7575e75e5e6d27dbed291d200146c3c538ecf6bef0937377",
-    "/chart-data/nasdaq100-distance-from-200dma.json": "8b1a185fd639ed7dbfd0aef6d08b51e4f2f11c2e9a7649370c7b1b462ce0ccb5",
-    "/chart-data/nasdaq100-within-5-percent-of-52-week-high.json": "ab221db2bc58c6e99ed633bf62343891e0b935759f0a7a9b0c3c1dc652004d66"
+    "/": "32b2b79bc001210abd673749a6c4b97a5436ff4790d591e0f884ac6b37dd73a4",
+    "/sitemap.xml": "b97cb85c068a4ed77c5286cad9da3cacaf7f38abaa591f8d3824164478f0b652",
+    "/chart-data/sp500.json": "51198c6de167bffea9cc5ea160c8b42a66d72836b2c6a6e8bb5e28cce4a922bd",
+    "/chart-data/gold.json": "a52f13a462602dffa56fd45dc4701f06135d2f94196b53454e90603349820f5b",
+    "/chart-data/sp500-sector-relative-strength.json": "d8b5466535bf7009a665efe1cde50dc7c519533b099ae717f0db96d3376ea662",
+    "/nasdaq100-percent-above-moving-averages/": "41a3419c1933d39d5e357aaf27673cb4c35532cfba24d185017a1aedf643f6e7",
+    "/nasdaq100-equal-weight-vs-cap-weight/": "74a53b106477ed2dfb07f72c7892500ca2e62e8f0f47e1333102186b5bce7f47",
+    "/nasdaq100-underwater/": "3061ec5b4e417f0859599146279c27c23b7e7bd14d3a3720115586bcb5e7cb54",
+    "/nasdaq100-distance-from-200dma/": "cb73c85605fb980ece1fdf9dc38a67284d1a9b95868340b40cb7e77aaac69dc4",
+    "/nasdaq100-within-5-percent-of-52-week-high/": "3561f8be1aae261460d9fa8b080ff8615e359cb14249f0fc6b150ca28bfebeb5",
+    "/chart-data/nasdaq100-percent-above-moving-averages.json": "e0e542eea782ef61d14ed0378e7318793ce7531fc4212231f8a281372e5a20b5",
+    "/chart-data/nasdaq100-equal-weight-vs-cap-weight.json": "81371b8a677838d6862593f2f2f96830bc3322c3670f6ba39ce2c8f5db8c62de",
+    "/chart-data/nasdaq100-underwater.json": "7e60d66623804b50ed1dacbff049f2bb477718765a816993aba7ae4c888de9ee",
+    "/chart-data/nasdaq100-distance-from-200dma.json": "e4b2f251d81154097cf0d64104de92a7c4c3bd61c91b23a927c1192b2e148fcd",
+    "/chart-data/nasdaq100-within-5-percent-of-52-week-high.json": "f948189b94e8cbf480872e213033c430341c06d780379239df58de27d0eeb6d2"
   }
 }
