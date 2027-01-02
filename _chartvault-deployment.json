@@ -1,17 +1,17 @@
 {
   "sourceSha": "aad0824b79a07a4098682fc0069eebbfa0142c05",
-  "contentSha256": "640781993c7a03c111c58f0bacb24a10f1fabc94c7f3b1148c3bcc58f904fae2",
+  "contentSha256": "e09948072116ee24caae572d9d8a733270059fd014dc56872dc08b1cc1788099",
   "datasets": {
     "sp500": "2026-12-31",
     "gold": "2026-12-31",
     "sp500-sector-relative-strength": "2026-12-31"
   },
   "publicChecks": {
-    "/": "5262ec7877fa7e38c3b09c1f36d18064e052e3cae0477838be5c05aab764234d",
-    "/sitemap.xml": "f9a250bb872f366d5891ce8d778522e76e1095d5395116083d6f5d9a077d8a7c",
-    "/chart-data/sp500.json": "ab42069d608ab1024a141c1a9e8e88ef2bc8553a2295f56cdf8ebd78beeab1d8",
-    "/chart-data/gold.json": "19bacdd7d82cb518eee0b1f9395f5f186ee72912cdd9043f0635fd960fb029fb",
-    "/chart-data/sp500-sector-relative-strength.json": "8cdd616420a5c087ae3aac84c3d53acd80479e5d43791c6468ee21e91789b2be",
+    "/": "011f0e35018df2ecccb1ca585c1264a1b73cb752efe0a6a127d52ffd646481d6",
+    "/sitemap.xml": "b5df4474a87f89e8a5ab9cb950f9a29e5b58d996873c9d3a8ad45111d9a3579a",
+    "/chart-data/sp500.json": "2ab029e19cfa058b040cfa27fdf780035738444b5712c2891342b8414d67eaa6",
+    "/chart-data/gold.json": "7a835236cbd4b90d5540d88365dffd8cb6a26417a2875a5cad628e7dc4cb3e74",
+    "/chart-data/sp500-sector-relative-strength.json": "915164ff1b0c1996973dc18f5de84dd6202446f748f3768632609ad7387f9308",
     "/nasdaq100-percent-above-moving-averages/": "0023a941b71345ba997a6ead75c2cc5ab2862b8ce2bfa2fd4b51f85e4a004a5d",
     "/nasdaq100-equal-weight-vs-cap-weight/": "2f7f8eadda213fea32d32b1c045889b80e014ae162fe0578ef679ddbf7c22135",
     "/nasdaq100-underwater/": "b708750eb1792dfeeb13f765c3d87e681a4f013ae1bb179e29ecbef7d409746c",
